@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - JobPortal</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-left">
+        <h1>Join JobPortal!</h1>
+        <p th:if="${error != null}"
+   th:text="${error}"
+   style="color: red; font-weight: bold;">
+</p>
+        <p>Create your account and discover exciting career opportunities.</p>
+        <a th:href="@{/}" class="back-home">← Back to Home</a>
+    </div>
+
+    <div class="login-right">
+        <h2>Create Account</h2>
+        <p class="login-subtitle">Register to get started</p>
+
+        <form action="/register" method="post">
+
+            <label>Full Name</label>
+            <input type="text" name="fullName"
+                   placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" name="password"
+                   placeholder="Create password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" name="confirmPassword"
+                   placeholder="Confirm password" required>
+
+            <button type="submit" class="login-btn">
+                Create Account
+            </button>
+
+        </form>
+
+        <p class="register-text">
+            Already have an account?
+            <a th:href="@{/login}">Login Now</a>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

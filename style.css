@@ -1,0 +1,276 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.logo span {
+    color: #0f172a;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin-left: 25px;
+    color: #334155;
+    font-weight: bold;
+}
+
+.register-btn {
+    background: #2563eb;
+    color: white !important;
+    padding: 12px 22px;
+    border-radius: 6px;
+}
+
+.hero {
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #facc15;
+}
+
+.hero-content > p {
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.search-box {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    max-width: 850px;
+    margin: 30px auto;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.search-box button,
+.apply-btn {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.popular {
+    font-size: 14px !important;
+}
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2,
+.jobs h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.feature-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #00000010;
+    flex: 1;
+}
+
+.feature-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.jobs {
+    text-align: center;
+    padding: 60px 20px;
+    background: #eff6ff;
+}
+
+.jobs p {
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+    background: #0f172a;
+    color: white;
+    padding: 25px;
+}
+
+@media(max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .search-box,
+    .feature-container {
+        flex-direction: column;
+    }
+}
+
+/* LOGIN PAGE */
+
+.login-container {
+    display: flex;
+    max-width: 950px;
+    min-height: 500px;
+    margin: 70px auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #00000015;
+}
+
+.login-left {
+    flex: 1;
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-left h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.login-left p {
+    line-height: 1.7;
+}
+
+.back-home {
+    color: white;
+    text-decoration: none;
+    margin-top: 35px;
+}
+
+.login-right {
+    flex: 1;
+    padding: 65px 45px;
+}
+
+.login-right h2 {
+    margin-bottom: 12px;
+    color: #172554;
+}
+
+.login-subtitle {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.login-right label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+}
+
+.login-right input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+}
+
+.login-right input:focus {
+    border-color: #2563eb;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-text {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.register-text a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media(max-width: 700px) {
+    .login-container {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .login-left, .login-right {
+        padding: 35px 25px;
+    }
+}
+

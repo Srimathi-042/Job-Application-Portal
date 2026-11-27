@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Job</title>
+</head>
+<body>
+
+    <h1>Add New Job</h1>
+
+    <form action="/jobs/save" method="post" th:object="${job}">
+
+        <label>Company Name:</label><br>
+        <input type="text" th:field="*{companyName}" required>
+        <br><br>
+
+        <label>Job Role:</label><br>
+        <input type="text" th:field="*{jobRole}" required>
+        <br><br>
+
+        <label>Location:</label><br>
+        <input type="text" th:field="*{location}" required>
+        <br><br>
+
+        <label>Status:</label><br>
+        <select th:field="*{status}" required>
+            <option value="">Select Status</option>
+            <option value="Applied">Applied</option>
+            <option value="Interview">Interview</option>
+            <option value="Selected">Selected</option>
+            <option value="Rejected">Rejected</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Save Job</button>
+
+    </form>
+
+    <br>
+    <a href="/jobs">Back to Job List</a>
+
+</body>
+</html>

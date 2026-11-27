@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Find Your Dream Job</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">Job<span>Portal</span></div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a th:href="@{/login}">Login</a>
+            <a th:href="@{/register}" class="register-btn">Register</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Find Your <span>Dream Job</span> Today</h1>
+        <p>Discover thousands of job opportunities and build your future with us.</p>
+
+        <form class="search-box" action="/jobs" method="get">
+            <input type="text" name="keyword"
+                   placeholder="Job title or keyword">
+
+            <input type="text" name="location"
+                   placeholder="Enter location">
+
+            <button type="submit">Search Jobs</button>
+        </form>
+
+        <p class="popular">Popular: Java Developer, Python Developer, Web Developer</p>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Why Choose JobPortal?</h2>
+
+    <div class="feature-container">
+        <div class="feature-card">
+            <h3>Find Jobs</h3>
+            <p>Explore job opportunities from different companies.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Easy Application</h3>
+            <p>Apply for your favourite jobs with simple steps.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Track Applications</h3>
+            <p>Check your job application status anytime.</p>
+        </div>
+    </div>
+</section>
+
+<section class="jobs" id="jobs">
+    <h2>Start Your Career Journey</h2>
+    <p>Register today and find the right opportunity for you.</p>
+    <a th:href="@{/register}" class="apply-btn">Get Started</a>
+</section>
+
+<footer>
+    <p>© 2026 JobPortal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

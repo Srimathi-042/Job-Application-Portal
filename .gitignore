@@ -1,0 +1,9 @@
+target/
+.classpath
+.project
+.settings/
+.factorypath
+.sts4-cache/
+
+# Keep database credentials private
+src/main/resources/application.properties
